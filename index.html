@@ -13,13 +13,132 @@
   <main>
     <section>
       <h2>Student Registration Form</h2>
-    </section>
+      <form action="#", method="POST">
+        <!--Personal Information-->
+        <fieldset>
+          <legend>Personal Information</legend>
 
-    <section>
-      <h2>Student Records</h2>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" 
+          placeholder="Enter your full name" required minlength="3" maxlength="50">
+
+          <br><br>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+          <br><br>
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter phone number" pattern="[0-9]{10}" maxlength="10" required>
+
+          <br><br>
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+          <br><br>
+
+          <label>Gender:</label>
+          <input type="radio" id="male" name="gender" value="Male" required>
+          <label for="male">Male</label>
+
+          <input type="radio" id="female" name="gender" value="Female">
+          <label for="female">Female</label>
+
+          <input type="radio" id="other" name="gender" value="Other">
+          <label for="other">Other</label>
+          <br><br>
+
+          <label for="address">Address:</label>
+          <br>
+
+          <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your address" required></textarea>
+          
+          </fieldset>
+          <br>
+
+          <!--Academic Information-->
+
+          <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="faculty">Faculty:</label>
+            <select id="faculty" name="faculty" required>
+
+              <option value="">Select Faculty</option>
+              <option value="BSc.CSIT">BSc.CSIT</option>
+              <option value="BCA">BCA</option>
+              <option value="BIM">BIM</option>
+              <option value="BBM">BBM</option>
+            </select>
+
+            <br><br>
+
+            <label for="semester">Semester:</label>
+            <select id="semester" name="semester" required>
+
+              <option value="">Select Semester</option>
+              <option value="1st">1st Semester</option>
+              <option value="2nd">2nd Semester</option>
+              <option value="3rd">3rd Semester</option>
+              <option value="4th">4th Semester</option>
+              <option value="5th">5th Semester</option>
+              <option value="6th">6th Semester</option>
+              <option value="7th">7th Semester</option>
+              <option value="8th">8th Semester</option>
+
+            </select>
+            <br><br>
+
+            <label>Skills:</label>
+            <br>
+            
+            <input type="checkbox" id="html" name="skills[]" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skill[]" value="CSS">
+            <label for="css"></label>
+            
+            <input type="checkbox" id="javascript" name="skill[]" value="JavaScript">
+            <label for="javascript"> JavaScript</label>
+
+            <input type="checkbox" id="python" name="skill[]" value="python">
+            <label for="python">Python</label>
+        
+          </fieldset>
+
+          <br>
+
+          <!--Additional Information-->
+          <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="photo">Upload Profile Picture:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+
+            <br><br>
+
+            <input type="checkbox" id="terms" name="terms" value="accepted" required>
+
+            <label for="terms">
+              I agree to the terms and conditons.
+            </label>
+          </fieldset>
+
+          <br>
+
+          <!----Form Buttons-->
+
+          <input type="submit" value="Register">
+          <input type="reset" value="Reset">
+
+      </form>
     </section>
   </main>
+  
+  <br>
+
   <footer>
+    <hr>
     <p>&copy; 2026 StudentHub. All Right Reserved.</p>
   </footer>
   
