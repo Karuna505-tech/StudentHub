@@ -96,7 +96,7 @@
             <label for="html">HTML</label>
 
             <input type="checkbox" id="css" name="skill[]" value="CSS">
-            <label for="css"></label>
+            <label for="css">CSS</label>
             
             <input type="checkbox" id="javascript" name="skill[]" value="JavaScript">
             <label for="javascript"> JavaScript</label>
@@ -132,6 +132,91 @@
           <input type="reset" value="Reset">
 
       </form>
+    </section>
+
+    <section>
+      <h2>Students Records</h2>
+
+      <table border="1" style="border-collapse: collapse;">
+
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Faculty</th>
+            <th>Semester</th>
+            <th>Roll Number</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>1</td>
+            <td>Ram Thapa</td>
+            <td>ram@gmail.com</td>
+            <td>9800000002</td>
+            <td>BSc.CSIT</td>
+            <td>5th</td>
+            <td>63</td>
+            <td>
+              <button>Edit</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>Sita Gurung</td>
+            <td>sita@gmail.com</td>
+            <td>9811000001</td>
+            <td>BCA</td>
+            <td>3rd</td>
+            <td>55</td>
+            <td>
+              <button>Edit</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td>Hari Sharma</td>
+            <td>hari@gmail.com</td>
+            <td>9800000008</td>
+            <td>BSc.CSIT</td>
+            <td rowspan="2">5th</td>
+            <td>75</td>
+            <td>
+              <button>Edit</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>4</td>
+            <td>Manu Shrestha</td>
+            <td>manu@gmail.com</td>
+            <td>9800000768</td>
+            <td>BSc.CSIT</td>
+            <td>46</td>
+            <td>
+              <button>Edit</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <td colspan="8"> TotalStudents:4 </td>
+          </tr>
+        </tfoot>
+
+      </table>
     </section>
   </main>
   
